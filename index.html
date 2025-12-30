@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<title>तुझ्यासाठी 💗</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body, html{
+    margin:0;
+    padding:0;
+    height:100%;
+    font-family:Segoe UI, sans-serif;
+    background:linear-gradient(180deg,#0d0d0d,#1a1a1a);
+    color:#f2f2f2;
+    text-align:center;
+}
+section{
+    padding:50px 20px;
+    display:none;
+    min-height:100vh;
+    box-sizing:border-box;
+    position:relative;
+}
+h1{
+    font-size:32px;
+    color:#ffb7d5;
+    margin-bottom:20px;
+}
+p{
+    font-size:18px;
+    line-height:2;
+    max-width:850px;
+    margin:0 auto 20px auto;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.7);
+}
+img{
+    width:100%;
+    max-width:420px;
+    border-radius:20px;
+    display:block;
+    margin:40px auto;
+    object-fit:cover;
+    box-shadow:0 20px 50px rgba(0,0,0,0.6);
+}
+#page5 img {
+    filter: brightness(50%);
+}
+button{
+    padding:12px 28px;
+    font-size:17px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    background:#ff9bd5;
+    color:#0d0d0d;
+    margin-top:25px;
+}
+.footer{
+    font-size:15px;
+    color:#bdbdbd;
+    margin-top:40px;
+}
+#passwordSection{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:linear-gradient(135deg,#ff9bd5,#ff7ac1);
+}
+input{
+    padding:12px;
+    font-size:16px;
+    border-radius:8px;
+    border:none;
+    margin-top:15px;
+    text-align:center;
+}
+audio{display:none;}
+</style>
+</head>
+<body>
+
+<!-- Optional BGM -->
+<audio autoplay loop id="bgm">
+  <source src="bgm.mp3" type="audio/mpeg">
+</audio>
+<script>document.getElementById('bgm').volume=0.2;</script>
+
+<!-- PASSWORD -->
+<section id="passwordSection">
+<h1>तुझ्यासाठी एक खास गोष्ट 💗</h1>
+<p>सुरुवात करण्यासाठी पासवर्ड टाका</p>
+<input type="password" id="passInput" placeholder="पासवर्ड">
+<br>
+<button onclick="checkPassword()">उघडा</button>
+<p id="wrongMsg" style="color:#ff6b6b;margin-top:12px;"></p>
+</section>
+
+<!-- PAGE 1 – Intro -->
+<section id="page1">
+<h1>आजचा दिवस खास आहे ✨</h1>
+<p>काही दिवस फक्त कॅलेंडरवर असतात, पण काही दिवस मनात खोलवर उतरतात. आजचा दिवस तसाच आहे.  
+<br><br>
+मनात अनेक आठवणी जागृत होतात, ते बालपणाचे क्षण जे आपल्याला नेहमी स्मित करतात.</p>
+<button onclick="nextPage('page2')">Next</button>
+</section>
+
+<!-- PAGE 2 – Swarali1 -->
+<section id="page2">
+<img src="Swarali1.jpg" alt="Swarali">
+<p>बालपणातले खेळ, मजा, आणि नाजूक क्षण…  
+जिथे आपण हसलो, ओरडलो, खेळलो आणि एकमेकांना हलके हलके टोचलं.  
+<br><br>
+ते क्षण स्मरणात इतके ताजे आहेत की आजही हृदयाला थिरकवतात.</p>
+<button onclick="nextPage('page3')">Next</button>
+</section>
+
+<!-- PAGE 3 – Swarali2 -->
+<section id="page3">
+<img src="Swarali2.jpg" alt="Swarali">
+<p>आपण कधी जवळ बसलो नाही, पण मनाशी मन जोडलेलं होतं.  
+<br><br>
+जरी शब्द फार कमी होते, तरी प्रत्येक नजरा, प्रत्येक हास्य हे संवाद होतं.  
+<br><br>
+कधी डोळ्यात पाणी आले, कधी हसू छुपं केलं,  
+पण ती भावना नेहमी खरी होती.</p>
+<button onclick="nextPage('page4')">Next</button>
+</section>
+
+<!-- PAGE 4 – Couple Pic -->
+<section id="page4">
+<img src="Spm1.jpeg" alt="Couple">
+<p>कधी एकत्र हसणं, कधी एकमेकांना शांतपणे पाहणं…  
+<br><br>
+ही क्षणं हृदयात खोलवर उतरतात.  
+<br><br>
+ही स्मृती आपल्याला आयुष्यभर सोबत ठेवेल.</p>
+<button onclick="nextPage('page5')">Next</button>
+</section>
+
+<!-- PAGE 5 – Alone boy -->
+<section id="page5">
+<img src="Spm.jpeg" alt="Alone Boy">
+<p>माझ्या भावना नेहमी शब्दात बसत नाहीत.  
+<br><br>
+तू माझ्या आयुष्यातली फक्त एक व्यक्ती नाहीस, तू माझ्या मनातली भावना आहेस जी रोज माझ्यासोबत असते.  
+<br><br>
+मी कधी गंमत करतो, कधी शांत राहतो, कधी मजबूत दिसतो…  
+पण आतून मी सगळं खोलवर अनुभवतो.</p>
+<button onclick="nextPage('page6')">Next</button>
+</section>
+
+<!-- PAGE 6 – Emotional Heartfelt -->
+<section id="page6">
+<p>
+तुझा विचार आला की माझं मन शांत होतं.  
+डोक्यातला गोंधळ, विचारांचा आवाज, सगळं हळूहळू थांबतं — फक्त तुझे डोळे, तुझं हसू, आणि माझ्याकडे पाहण्याची तुझी शांत नजर उरते.  
+<br><br>
+मी कधी चुकीच्या मार्गाने विचार केला, पण मनाची खरी भावना नेहमी तुझ्यासाठी होती.  
+</p>
+<button onclick="nextPage('page7')">Next</button>
+</section>
+
+<!-- PAGE 7 – Birthday Wish -->
+<section id="page7">
+<h1>वाढदिवसाच्या हार्दिक शुभेच्छा 🎂💗</h1>
+<p>
+आजचा दिवस तुला हलकं वाटावा, तुला शांत वाटावं.  
+आयुष्याने तुला नेहमी समजून घ्यावं, जपावं आणि कधीही एकटी पडू नये.  
+<br><br>
+तू हसत राहावीस, तुला ठीक वाटावं, आणि तुला हे जाणवावं की तू खूप महत्वाची आहेस.  
+<br><br>
+आजचा दिवस तुझ्यासाठी खास आहे, आणि या खास दिवसावर तुला माझ्याकडून ही आठवण… #spm_09
+</p>
+<div class="footer">#spm_09</div>
+</section>
+
+<script>
+function checkPassword(){
+    var pass=document.getElementById('passInput').value;
+    if(pass==='spm_09'){
+        document.getElementById('passwordSection').style.display='none';
+        document.getElementById('page1').style.display='block';
+    } else {
+        document.getElementById('wrongMsg').innerText='चुकीचा पासवर्ड, पुन्हा प्रयत्न करा';
+    }
+}
+
+function nextPage(pageId){
+    var sections=document.querySelectorAll('section');
+    sections.forEach(function(sec){sec.style.display='none';});
+    document.getElementById(pageId).style.display='block';
+}
+</script>
+
+</body>
+  </html>
